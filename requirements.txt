@@ -1,0 +1,52 @@
+# ---------------------------
+# Resume & JD Parsing
+# ---------------------------
+pymupdf               # PDF text extraction (fast + accurate)
+pdfplumber            # Alternative PDF text extraction (tables too)
+python-docx           # Parse .docx resumes
+docx2txt              # Another option for .docx parsing
+
+# ---------------------------
+# NLP & Text Processing
+# ---------------------------
+spacy                 # NLP pipeline (tokenization, NER, POS tagging)
+nltk                  # Stopwords, stemming, tokenization
+rapidfuzz             # Fast fuzzy string matching (better than fuzzywuzzy)
+thefuzz
+rank-bm25
+
+# ---------------------------
+# RAG Orchestration & Embeddings
+# ---------------------------
+langchain             # Orchestrate LLM workflows
+langchain-community
+langgraph             # Build structured pipelines/state machines
+openai                # OpenAI API client (embeddings + LLMs)
+faiss-cpu             # Local vector database for embeddings
+chromadb              # Alternative local vector database
+tiktoken              # Tokenizer for OpenAI models (chunking support)
+
+# ---------------------------
+# Config, Logging & Utils
+# ---------------------------
+pydantic              # Config and schema validation
+python-dotenv         # Load environment variables from .env
+loguru                # Nice logging (structured + colored)
+
+# ---------------------------
+# Backend & Frontend
+# ---------------------------
+fastapi               # Backend REST API
+uvicorn               # Fast API server (ASGI)
+streamlit             # Quick MVP dashboard for recruiters
+
+# ---------------------------
+# Testing
+# ---------------------------
+pytest                # Unit testing
+pytest-asyncio        # Async test support
+
+# ---------------------------
+# (Optional) Observability
+# ---------------------------
+langsmith             # Debugging & observability for LangChain workflows

@@ -1,0 +1,41 @@
+[
+    {
+        "title": "Unspecified Role",
+        "must_have_skills": [],
+        "good_to_have_skills": [],
+        "qualifications": "",
+        "raw_text": "axion ray\u2019s mission is to improve the quality and safety of engineered products - airplanes, electric vehicles, and medical devices, by creating the world\u2019s best proactive management platform, powered by the latest advances in artificial intelligence. we're revolutionizing the way next-gen vehicles are made and are partnering with forward-looking engineering leaders to create and deploy ai models that will accelerate our speed to an electric and supersonic future. axion leverages bleeding-edge tech & ai stack - including generative ai and nlp/llms - to solve real-world problems. our team includes experts in enterprise ai from palantir, mckinsey & quantumblack, and other top tech companies. since our founding at the onset of 2021, we\u2019ve deployed across some of the largest automotive and aerospace companies in the world. if you want the chance to help build the future of engineering, join us! what you will do \u25cf\u200b understand manufacturing data from clients, and devise strategies to solve pain points and add business value. \u25cf\u200b work on data exploration, analysis, and automation of data cleaning tasks. \u25cf\u200b work with the data science and product team to generate required insights on the client\u2019s data. who you are \u25cf\u200b bachelor's degree in mechanical/automotive/production/manufacturing engineering. \u25cf\u200b has at least one year of experience in a manufacturing company. \u25cf\u200b can understand, interpret and define the relationship among entities in manufacturing data, and technical statements. \u25cf\u200b can work on engagements from understanding the business objective through data exploration, identification, and validation. \u25cf\u200b can collaborate with stakeholders including machine learning engineers, data scientists, data engineers, and product managers \u25cf\u200b experience in working on excel sheets or other interfaces for processing large amounts of data that is available in documents. \u25cf\u200b experience in python(pandas)/r axion ray is an equal opportunity / affirmative action employer committed to diversity in the workplace. all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, disability, protected veteran status, gender identity, or any other factor protected by applicable federal, state, or local laws."
+    },
+    {
+        "title": "1. data science interns",
+        "must_have_skills": [
+            "\u2022 work on data engineering",
+            "data visualization",
+            "and data science tasks. \u2022 build deep learning models using generative ai",
+            "computer vision",
+            "and nlp. \u2022 apply ml and deep learning algorithms effectively. \u2022 work with data visualization tools like tableau or power bi. \u2022 perform data processing using pandas and spark. \u2022 possess strong analytical and problem",
+            "solving skills. \u2022"
+        ],
+        "good_to_have_skills": [],
+        "qualifications": "\u2022 qualification: b.tech, be \u2022 batch eligibility: 2023 and earlier pass-outs \u2022",
+        "raw_text": " \u2022 internship duration: 6 months, followed by permanent employment based on performance \u2022 bond: 2.6 years, including the internship period (total 30 months from joining) \u2022 role overview: \u2022 work on data engineering, data visualization, and data science tasks. \u2022 build deep learning models using generative ai, computer vision, and nlp. \u2022 apply ml and deep learning algorithms effectively. \u2022 work with data visualization tools like tableau or power bi. \u2022 perform data processing using pandas and spark. \u2022 possess strong analytical and problem-solving skills. \u2022 eligibility criteria: \u2022 qualification: b.tech, be \u2022 batch eligibility: 2023 and earlier pass-outs \u2022 job types: full-time, internship, fresher, permanent \u2022 stipend: \u20b95,000 per month \u2022 schedule: day shift, monday to friday \u2022 location: pune (onsite) "
+    },
+    {
+        "title": "2. data engineer intern",
+        "must_have_skills": [
+            "\u2022 formal training on python & spark \u2022 no prior experience required; 2022 or earlier graduates preferred \u2022 job responsibilities: \u2022 build scalable streaming data pipelines \u2022 write complex sql queries to transform source data \u2022 write stable",
+            "enterprise",
+            "grade code \u2022 deploy data pipelines with devops team \u2022 build automated job scheduling and monitoring scripts \u2022 skills: \u2022 exceptional programming skills in python",
+            "spark",
+            "kafka",
+            "pyspark",
+            "and c++ \u2022 strong sql and complex query writing skills \u2022 knowledge of pandas",
+            "numpy",
+            "and databricks (advantageous) \u2022 familiarity with exploratory data analysis and data pre",
+            "processing \u2022"
+        ],
+        "good_to_have_skills": [],
+        "qualifications": "\u2022 qualification: b.tech, be \u2022 batch eligibility: 2023 and earlier pass-outs \u2022",
+        "raw_text": " \u2022 location: pune (onsite) \u2022 internship duration: 6 months \u2022 bond: 24 months post internship if converted to job \u2022 requirements: \u2022 formal training on python & spark \u2022 no prior experience required; 2022 or earlier graduates preferred \u2022 job responsibilities: \u2022 build scalable streaming data pipelines \u2022 write complex sql queries to transform source data \u2022 write stable, enterprise-grade code \u2022 deploy data pipelines with devops team \u2022 build automated job scheduling and monitoring scripts \u2022 skills: \u2022 exceptional programming skills in python, spark, kafka, pyspark, and c++ \u2022 strong sql and complex query writing skills \u2022 knowledge of pandas, numpy, and databricks (advantageous) \u2022 familiarity with exploratory data analysis and data pre-processing \u2022 eligibility criteria: \u2022 qualification: b.tech, be \u2022 batch eligibility: 2023 and earlier pass-outs \u2022 job types: full-time, internship, fresher, permanent \u2022 stipend: \u20b95,000 per month \u2022 schedule: day shift, monday to friday"
+    }
+]

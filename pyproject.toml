@@ -1,0 +1,34 @@
+[project]
+name = "automated-resume-relevance"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.1.0",
+    "docx2txt>=0.9",
+    "faiss-cpu>=1.12.0",
+    "fastapi>=0.116.2",
+    "ipykernel>=6.30.1",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langgraph>=0.6.7",
+    "langsmith>=0.4.29",
+    "loguru>=0.7.3",
+    "nltk>=3.9.1",
+    "openai>=1.108.1",
+    "pdfplumber>=0.11.7",
+    "pydantic>=2.11.9",
+    "pymupdf>=1.26.4",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.1.1",
+    "rank-bm25>=0.2.2",
+    "rapidfuzz>=3.14.1",
+    "spacy>=3.8.7",
+    "streamlit>=1.49.1",
+    "thefuzz>=0.22.1",
+    "tiktoken>=0.11.0",
+    "uvicorn>=0.36.0",
+]
